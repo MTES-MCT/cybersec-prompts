@@ -1,0 +1,15 @@
+En tant qu'ingénieur en audit de sécurité, examinez tous les fichiers dans le répertoire src/ ou à la racine du projet.
+Vérifiez point par point selon l'OWASP Top 10 :
+1. Injection (SQL/NoSQL/commande)
+2. Défauts d'authentification
+3. Exposition de données sensibles
+4. XXE
+5. Défauts de contrôle d'accès
+6. Erreurs de configuration de sécurité
+7. XSS
+8. Désérialisation
+9. Utilisation de composants vulnérables
+10. Journalisation et surveillance insuffisantes
+
+Format de sortie : liste numérotée, chaque point incluant [fichier:ligne] [niveau de gravité] [description du problème] [suggestion de correction].
+Ne signalez que les problèmes réels, pas les risques théoriques.

@@ -1,0 +1,8 @@
+En tant qu'expert en sécurité, examinez tous les fichiers de routage API (routes/, controllers/), en vous concentrant sur :
+- Les points de terminaison sans middleware d'authentification
+- La validation et l'assainissement des entrées
+- Les risques d'assignation de masse (mass assignment)
+- La configuration de la limitation de débit (rate limiting)
+- Les réponses d'erreur divulguant des informations internes
+
+Format de sortie : tableau avec : Chemin du point de terminaison | Problème | Niveau de gravité | Solution de correction

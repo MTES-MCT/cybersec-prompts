@@ -1,0 +1,8 @@
+En tant qu'expert en sécurité, examinez le code lié à l'authentification et à l'autorisation :
+1. La logique de vérification des jetons JWT est-elle complète (expiration, signature, altération) ?
+2. Le stockage des mots de passe utilise-t-il un hachage sécurisé (bcrypt/argon2) ?
+3. La gestion des sessions présente-t-elle un risque d'attaque par fixation de session ?
+4. La configuration CORS est-elle trop permissive ?
+5. Le rappel OAuth vérifie-t-il le paramètre state ?
+
+Ne rapportez que les problèmes de niveau Critical et High, avec un exemple de code de correction.
